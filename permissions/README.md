@@ -8,3 +8,4 @@
 7-everybody: Adds execute permission to all users.
 8-James_Bond: Sets all permissions for others and no permissions for owner and group.
 9-John_Doe: Sets the permissions of the file hello to 753.
+10-mirror_permissions: Copies the permissions of olleh to hello.
