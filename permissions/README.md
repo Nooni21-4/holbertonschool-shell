@@ -6,3 +6,4 @@
 5-execute: Adds execute permission to the owner of the file hello.
 6-multiple_permissions: Adds execute permission to owner and group, and read permission to others.
 7-everybody: Adds execute permission to all users.
+8-James_Bond: Sets all permissions for others and no permissions for owner and group.
