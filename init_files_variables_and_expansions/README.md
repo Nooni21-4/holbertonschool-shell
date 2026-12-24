@@ -12,3 +12,4 @@
 11-binary_to_decimal: Converts a binary number to decimal.
 12-combinations: Prints all possible combinations of two lowercase letters except oo.
 13-print_float: Prints a number with two decimal places.
+14-decimal_to_hexadecimal: Converts a decimal number to hexadecimal.
