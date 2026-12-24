@@ -3,3 +3,4 @@
 1-hello_you: Prints hello followed by the current Linux username.
 2-path: Adds /action to the end of the PATH environment variable.
 4-global_variables: Lists all environment variables.
+5-local_variables: Lists all local variables, environment variables, and functions.
